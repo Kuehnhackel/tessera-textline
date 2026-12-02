@@ -1,7 +1,7 @@
 # The manifest: who made the plugin, what it may do, and what the Tessera app shows. It holds no code and no words:
 # every name, label and hint below is a key into translations/<language>.json, part "app" (docs/MANIFEST.md).
 id: textline
-version: 0.2.0
+version: 0.2.1
 # 0.15 for the option of kind entity (a state shown in the line as {state}), 0.26 for the card's own colour.
 api: "0.26"
 icon: form-textbox

@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.2.1
+- The README says what the plugin is: a hobby project, free, without warranty, with a way to say thanks.
+
 ## 0.2.0
 - **Background**: the tile in one of the screen's colours (red, orange, yellow, green, mint, blue, purple, pink, grey),
   in the light and the dark look. A text colour that would be hard to read on it shows as Normal.
