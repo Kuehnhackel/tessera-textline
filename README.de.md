@@ -24,6 +24,7 @@ oder der Akzentfarbe des Bildschirms, auf einer Kachel in der Farbe deiner Wahl.
 
 ## Gut zu wissen
 
+- Getestet auf dem CrowPanel Advanced 10.1 ESP32-P4.
 - Der Bildschirm hat feste Schriften, und ein Plugin bringt keine eigenen mit. Fett wird deshalb gezeichnet, indem
   derselbe Text zweimal minimal versetzt erscheint. Das klappt in jeder Größe und bei jeder Skalierung.
 - Eine Zeile wird nie größer als ihre Kachel: Eine Skalierung, die sie zu hoch machen würde, wird so weit verringert,

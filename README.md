@@ -23,6 +23,7 @@ further in percent, **bold**, underlined, left, centred or right, in the screen'
 
 ## Good to know
 
+- Tried on the CrowPanel Advanced 10.1 ESP32-P4.
 - The screen has a fixed set of fonts and a plugin brings none, so bold is drawn as the same words twice, a hair apart.
   It works in every size and at every scale.
 - A line never grows past its tile: a scale that would make it taller is taken down to fit, and a text that is too
