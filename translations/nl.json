@@ -1,0 +1,41 @@
+{
+  "_meta": {
+    "name": "Nederlands"
+  },
+  "screen": {
+    "empty": "Typ een tekst in de editor"
+  },
+  "app": {
+    "name": "Tekstregel",
+    "summary": "Eén regel tekst, zo groot als je wilt: geschaald, vet en onderstreept.",
+    "tile_name": "Tekstregel",
+    "tile_example": "Welkom thuis",
+    "text": "Tekst",
+    "text_hint": "Wat de regel zegt, tot 64 tekens. {state} zet de status van de entiteit hieronder erin, bijvoorbeeld: Buiten {state} °C.",
+    "size": "Grootte",
+    "size_hint": "Een van de tekstgroottes van het scherm, of Auto: de grootste die in de tegel past.",
+    "size_auto": "Auto (grootste die past)",
+    "size_s": "S",
+    "size_m": "M",
+    "size_l": "L",
+    "size_xl": "XL",
+    "size_xxl": "XXL",
+    "scale": "Schaal",
+    "scale_hint": "Maakt de tekst nog groter of kleiner, van 50 tot 300 %. Boven 100 % wordt hij iets zachter; groter dan de tegel wordt hij nooit.",
+    "bold": "Vet",
+    "bold_hint": "De regel in dikkere lijnen.",
+    "underline": "Onderstreept",
+    "underline_hint": "Een lijn onder de tekst.",
+    "align": "Uitlijning",
+    "align_left": "Links",
+    "align_center": "Midden",
+    "align_right": "Rechts",
+    "color": "Kleur",
+    "color_hint": "De kleuren van het scherm, in de lichte en de donkere weergave.",
+    "color_ink": "Normaal",
+    "color_muted": "Grijs",
+    "color_accent": "Accent",
+    "source": "Entiteit voor {state}",
+    "source_hint": "Optioneel: de status staat in de tekst op de plek van {state}, of alleen als de tekst leeg is."
+  }
+}

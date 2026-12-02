@@ -1,0 +1,66 @@
+# The manifest: who made the plugin, what it may do, and what the Tessera app shows. It holds no code and no words:
+# every name, label and hint below is a key into translations/<language>.json, part "app" (docs/MANIFEST.md).
+id: textline
+version: 0.1.0
+# 0.15 for the option of kind entity (a state shown in the line as {state}).
+api: "0.15"
+icon: form-textbox
+maintainer: Kuehnhackel
+license: MIT
+stage: beta
+topics: [home]
+requires:
+  esphome: 2026.6.2
+boards: any
+flash_kb: 4
+
+tiles:
+  # One line of text, as large as it should be: one of the screen's five text sizes or the largest that fits, scaled
+  # further in percent, bold, underlined, left, centred or right, in the ink, the grey or the accent of the screen.
+  - id: line
+    name: tile_name
+    icon: form-textbox
+    sizes: { min: 1x1, max: 4x4 }
+    # Two labels (the second makes it bold) and a text of 64 bytes, the state beside it.
+    memory: 1500
+    example: tile_example
+    options:
+      - { id: text, kind: text, label: text, hint: text_hint }
+      - id: size
+        kind: choice
+        default: auto
+        label: size
+        hint: size_hint
+        choices:
+          - { value: auto, label: size_auto }
+          - { value: s, label: size_s }
+          - { value: m, label: size_m }
+          - { value: l, label: size_l }
+          - { value: xl, label: size_xl }
+          - { value: xxl, label: size_xxl }
+      - { id: scale, kind: number, min: 50, max: 300, step: 10, unit: "%", default: 100, label: scale, hint: scale_hint }
+      - { id: bold, kind: toggle, default: false, label: bold, hint: bold_hint }
+      - { id: underline, kind: toggle, default: false, label: underline, hint: underline_hint }
+      - id: align
+        kind: choice
+        default: center
+        label: align
+        choices:
+          - { value: left, label: align_left }
+          - { value: center, label: align_center }
+          - { value: right, label: align_right }
+      - id: color
+        kind: choice
+        default: ink
+        label: color
+        hint: color_hint
+        choices:
+          - { value: ink, label: color_ink }
+          - { value: muted, label: color_muted }
+          - { value: accent, label: color_accent }
+      # Optional: an entity whose state stands where the text says {state} ("Draußen {state} °C").
+      - id: source
+        kind: entity
+        domains: [input_text, text, sensor, input_number, input_select, select, number]
+        label: source
+        hint: source_hint

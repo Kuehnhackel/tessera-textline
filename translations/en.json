@@ -1,0 +1,41 @@
+{
+  "_meta": {
+    "name": "English"
+  },
+  "screen": {
+    "empty": "Type a text in the editor"
+  },
+  "app": {
+    "name": "Text line",
+    "summary": "One line of text, as large as you like: scaled, bold and underlined.",
+    "tile_name": "Text line",
+    "tile_example": "Welcome home",
+    "text": "Text",
+    "text_hint": "What the line says, up to 64 characters. {state} puts in the state of the entity below, for example: Outside {state} °C.",
+    "size": "Size",
+    "size_hint": "One of the screen's text sizes, or Auto: the largest that fits the tile.",
+    "size_auto": "Auto (largest that fits)",
+    "size_s": "S",
+    "size_m": "M",
+    "size_l": "L",
+    "size_xl": "XL",
+    "size_xxl": "XXL",
+    "scale": "Scale",
+    "scale_hint": "Makes the text larger or smaller still, from 50 to 300 %. Above 100 % it gets a little softer; it never grows past the tile.",
+    "bold": "Bold",
+    "bold_hint": "The line in heavier strokes.",
+    "underline": "Underlined",
+    "underline_hint": "A line under the text.",
+    "align": "Alignment",
+    "align_left": "Left",
+    "align_center": "Centre",
+    "align_right": "Right",
+    "color": "Colour",
+    "color_hint": "The screen's own colours, in the light and the dark look.",
+    "color_ink": "Normal",
+    "color_muted": "Grey",
+    "color_accent": "Accent",
+    "source": "Entity for {state}",
+    "source_hint": "Optional: its state stands in the text where it says {state}, or alone when the text is empty."
+  }
+}

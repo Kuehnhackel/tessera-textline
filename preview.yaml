@@ -1,0 +1,28 @@
+# What tools/preview.py shows: the tile on every kind of screen (docs/PREVIEW.md). Never put a secret here.
+tiles:
+  - tile: line
+    name: Auto, bold
+    options:
+      text: "Welcome home"
+      bold: true
+  - tile: line
+    name: Underlined, left
+    sizes: [2x1, 4x1]
+    options:
+      text: "Wohnmobil"
+      size: l
+      underline: true
+      align: left
+  - tile: line
+    name: Scaled, accent
+    sizes: [2x2, 4x2]
+    options:
+      text: "Abfahrt 8:00"
+      size: m
+      scale: 200
+      bold: true
+      underline: true
+      color: accent
+  - tile: line
+    name: Empty
+    sizes: [2x1]

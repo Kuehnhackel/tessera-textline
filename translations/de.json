@@ -1,0 +1,41 @@
+{
+  "_meta": {
+    "name": "Deutsch"
+  },
+  "screen": {
+    "empty": "Text im Editor eintragen"
+  },
+  "app": {
+    "name": "Textzeile",
+    "summary": "Eine Zeile Text, so groß wie du willst: skaliert, fett und unterstrichen.",
+    "tile_name": "Textzeile",
+    "tile_example": "Willkommen zu Hause",
+    "text": "Text",
+    "text_hint": "Was die Zeile zeigt, bis 64 Zeichen. {state} setzt den Zustand der Entität unten ein, zum Beispiel: Draußen {state} °C.",
+    "size": "Größe",
+    "size_hint": "Eine der Schriftgrößen des Bildschirms, oder Auto: die größte, die in die Kachel passt.",
+    "size_auto": "Auto (größte, die passt)",
+    "size_s": "S",
+    "size_m": "M",
+    "size_l": "L",
+    "size_xl": "XL",
+    "size_xxl": "XXL",
+    "scale": "Skalierung",
+    "scale_hint": "Vergrößert oder verkleinert die Schrift weiter, von 50 bis 300 %. Über 100 % wird sie etwas weicher; größer als die Kachel wird sie nie.",
+    "bold": "Fett",
+    "bold_hint": "Die Zeile in kräftigen Strichen.",
+    "underline": "Unterstrichen",
+    "underline_hint": "Eine Linie unter der Zeile.",
+    "align": "Ausrichtung",
+    "align_left": "Links",
+    "align_center": "Mitte",
+    "align_right": "Rechts",
+    "color": "Farbe",
+    "color_hint": "Die Farben des Bildschirms, im hellen wie im dunklen Aussehen.",
+    "color_ink": "Normal",
+    "color_muted": "Grau",
+    "color_accent": "Akzent",
+    "source": "Entität für {state}",
+    "source_hint": "Optional: deren Zustand steht im Text an der Stelle von {state}, oder allein, wenn der Text leer ist."
+  }
+}
