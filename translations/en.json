@@ -35,6 +35,18 @@
     "color_ink": "Normal",
     "color_muted": "Grey",
     "color_accent": "Accent",
+    "background": "Background",
+    "background_hint": "The colour of the tile, in the light and the dark look. A text colour that would be hard to read on it becomes Normal.",
+    "bg_auto": "Default",
+    "bg_red": "Red",
+    "bg_orange": "Orange",
+    "bg_yellow": "Yellow",
+    "bg_green": "Green",
+    "bg_mint": "Mint",
+    "bg_blue": "Blue",
+    "bg_purple": "Purple",
+    "bg_pink": "Pink",
+    "bg_gray": "Grey",
     "source": "Entity for {state}",
     "source_hint": "Optional: its state stands in the text where it says {state}, or alone when the text is empty."
   }

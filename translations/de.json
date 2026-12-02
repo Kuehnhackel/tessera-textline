@@ -35,6 +35,18 @@
     "color_ink": "Normal",
     "color_muted": "Grau",
     "color_accent": "Akzent",
+    "background": "Hintergrund",
+    "background_hint": "Die Farbe der Kachel, im hellen wie im dunklen Aussehen. Eine Textfarbe, die darauf schlecht zu lesen wäre, wird Normal.",
+    "bg_auto": "Standard",
+    "bg_red": "Rot",
+    "bg_orange": "Orange",
+    "bg_yellow": "Gelb",
+    "bg_green": "Grün",
+    "bg_mint": "Mint",
+    "bg_blue": "Blau",
+    "bg_purple": "Lila",
+    "bg_pink": "Pink",
+    "bg_gray": "Grau",
     "source": "Entität für {state}",
     "source_hint": "Optional: deren Zustand steht im Text an der Stelle von {state}, oder allein, wenn der Text leer ist."
   }

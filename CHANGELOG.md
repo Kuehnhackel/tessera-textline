@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.0
+- **Background**: the tile in one of the screen's colours (red, orange, yellow, green, mint, blue, purple, pink, grey),
+  in the light and the dark look. A text colour that would be hard to read on it shows as Normal.
+- Needs a Tessera with plugin API 0.26 or newer; on an older one the screen says so when it builds.
+
 ## 0.1.2
 - A picture on the Plugins page.
 - A tile at the largest size fills the whole page; the separate switch for it is gone, so the plugin also fits the

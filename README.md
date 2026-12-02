@@ -1,7 +1,7 @@
 # Text line
 
 One line of text on a tile, as large as you like: one of the screen's text sizes or the largest that fits, scaled
-further in percent, **bold**, underlined, left, centred or right, in the screen's normal, grey or accent colour.
+further in percent, **bold**, underlined, left, centred or right, in the screen's normal, grey or accent colour, on a tile of the colour you choose.
 
 ## Set up
 
@@ -18,6 +18,7 @@ further in percent, **bold**, underlined, left, centred or right, in the screen'
 | **Underlined** | a line under the text |
 | **Alignment** | left, centre, right |
 | **Colour** | normal, grey, accent |
+| **Background** | the tile's colour: default, red, orange, yellow, green, mint, blue, purple, pink, grey. A text colour that would be hard to read on it shows as normal |
 | **Entity for {state}** | optional: its state replaces `{state}` in the text (`Outside {state} °C`), or stands alone when the text is empty |
 
 ## Good to know
@@ -26,5 +27,6 @@ further in percent, **bold**, underlined, left, centred or right, in the screen'
   It works in every size and at every scale.
 - A line never grows past its tile: a scale that would make it taller is taken down to fit, and a text that is too
   long is cut with dots.
+- It needs a Tessera with plugin API 0.26 or newer (for the background).
 - The tile keeps one line. For several lines, headings and colours in one tile, Tessera's own **Template** tile is the
   better fit.

@@ -54,7 +54,9 @@ def page(size, columns, rows, look, tiles, clock='08:33', date='Wed 2 Dec'):
     for (c, r, cs, rs), parts in tiles:
         box = (gap + c * (cw + gap), bar + gap + r * (ch + gap),
                gap + c * (cw + gap) + cs * cw + (cs - 1) * gap, bar + gap + r * (ch + gap) + rs * ch + (rs - 1) * gap)
-        draw.rounded_rectangle(box, round(gap * 1.6), fill=look['card'])
+        parts = dict(parts)
+        card = parts.pop('card', None)   # a card colour of the option Background (core.py, TILE_BACKGROUNDS)
+        draw.rounded_rectangle(box, round(gap * 1.6), fill=card or look['card'])
         line(draw, box, look=look, **parts)
     return img
 
@@ -63,10 +65,10 @@ def main():
     large = page((2560, 1600), 4, 3, LIGHT, [
         ((0, 0, 4, 1), dict(text='Welcome home', size=200, weight=500, bold=True)),
         ((0, 1, 1, 1), dict(text='Hi', size=110, weight=500)),
-        ((1, 1, 2, 1), dict(text='4.5 °C', size=150, weight=500, bold=True, role='accent')),
+        ((1, 1, 2, 1), dict(text='4.5 °C', size=150, weight=500, bold=True, role='accent', card=(0xD9, 0xEA, 0xFB))),
         ((3, 1, 1, 1), dict(text='Rain', size=110, weight=500, role='muted')),
         ((0, 2, 1, 1), dict(text='Gym', size=110, weight=500, bold=True)),
-        ((1, 2, 2, 1), dict(text='Kitchen', size=130, weight=500, underline=True)),
+        ((1, 2, 2, 1), dict(text='Kitchen', size=130, weight=500, underline=True, card=(0xFF, 0xF0, 0xC2))),
         ((3, 2, 1, 1), dict(text='Mon', size=110, weight=500, role='muted', underline=True)),
     ])
     small = page((960, 960), 2, 2, DARK, [
@@ -75,7 +77,7 @@ def main():
     ])
     tiny = page((640, 480), 2, 2, LIGHT, [
         ((0, 0, 2, 1), dict(text='Good morning', size=70, weight=500, bold=True)),
-        ((0, 1, 2, 1), dict(text='Wash day', size=60, underline=True, role='accent')),
+        ((0, 1, 2, 1), dict(text='Wash day', size=60, underline=True, role='accent', card=(0xD9, 0xEE, 0xDC))),
     ])
     app = json.loads((HERE / 'translations' / 'en.json').read_text(encoding='utf-8'))['app']
     image = si.picture(large, small, tiny, None, None, app['name'], app['summary'])

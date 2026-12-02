@@ -35,6 +35,18 @@
     "color_ink": "Normaal",
     "color_muted": "Grijs",
     "color_accent": "Accent",
+    "background": "Achtergrond",
+    "background_hint": "De kleur van de tegel, in de lichte en de donkere weergave. Een tekstkleur die erop slecht leesbaar is, wordt Normaal.",
+    "bg_auto": "Standaard",
+    "bg_red": "Rood",
+    "bg_orange": "Oranje",
+    "bg_yellow": "Geel",
+    "bg_green": "Groen",
+    "bg_mint": "Mint",
+    "bg_blue": "Blauw",
+    "bg_purple": "Paars",
+    "bg_pink": "Roze",
+    "bg_gray": "Grijs",
     "source": "Entiteit voor {state}",
     "source_hint": "Optioneel: de status staat in de tekst op de plek van {state}, of alleen als de tekst leeg is."
   }

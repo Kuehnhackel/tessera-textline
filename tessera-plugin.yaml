@@ -1,9 +1,9 @@
 # The manifest: who made the plugin, what it may do, and what the Tessera app shows. It holds no code and no words:
 # every name, label and hint below is a key into translations/<language>.json, part "app" (docs/MANIFEST.md).
 id: textline
-version: 0.1.2
-# 0.15 for the option of kind entity (a state shown in the line as {state}).
-api: "0.15"
+version: 0.2.0
+# 0.15 for the option of kind entity (a state shown in the line as {state}), 0.26 for the card's own colour.
+api: "0.26"
 icon: form-textbox
 maintainer: Kuehnhackel
 license: MIT
@@ -59,6 +59,23 @@ tiles:
           - { value: ink, label: color_ink }
           - { value: muted, label: color_muted }
           - { value: accent, label: color_accent }
+      # The card's colour, the screen's own colours of a tile (ui::set_card_color); "auto" leaves the plain card.
+      - id: background
+        kind: choice
+        default: auto
+        label: background
+        hint: background_hint
+        choices:
+          - { value: auto, label: bg_auto }
+          - { value: red, label: bg_red }
+          - { value: orange, label: bg_orange }
+          - { value: yellow, label: bg_yellow }
+          - { value: green, label: bg_green }
+          - { value: mint, label: bg_mint }
+          - { value: blue, label: bg_blue }
+          - { value: purple, label: bg_purple }
+          - { value: pink, label: bg_pink }
+          - { value: gray, label: bg_gray }
       # Optional: an entity whose state stands where the text says {state} ("Draußen {state} °C").
       - id: source
         kind: entity

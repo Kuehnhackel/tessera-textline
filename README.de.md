@@ -2,7 +2,7 @@
 
 Eine Zeile Text auf einer Kachel, so groß wie du willst: in einer der Schriftgrößen des Bildschirms oder der größten,
 die passt, weiter skaliert in Prozent, **fett**, unterstrichen, links, mittig oder rechts, in der normalen, der grauen
-oder der Akzentfarbe des Bildschirms.
+oder der Akzentfarbe des Bildschirms, auf einer Kachel in der Farbe deiner Wahl.
 
 ## Einrichten
 
@@ -19,6 +19,7 @@ oder der Akzentfarbe des Bildschirms.
 | **Unterstrichen** | eine Linie unter dem Text |
 | **Ausrichtung** | links, Mitte, rechts |
 | **Farbe** | Normal, Grau, Akzent |
+| **Hintergrund** | die Farbe der Kachel: Standard, Rot, Orange, Gelb, Grün, Mint, Blau, Lila, Pink, Grau. Eine Textfarbe, die darauf schlecht zu lesen wäre, wird Normal |
 | **Entität für {state}** | optional: ihr Zustand ersetzt `{state}` im Text (`Draußen {state} °C`) oder steht allein, wenn der Text leer ist |
 
 ## Gut zu wissen
@@ -27,5 +28,6 @@ oder der Akzentfarbe des Bildschirms.
   derselbe Text zweimal minimal versetzt erscheint. Das klappt in jeder Größe und bei jeder Skalierung.
 - Eine Zeile wird nie größer als ihre Kachel: Eine Skalierung, die sie zu hoch machen würde, wird so weit verringert,
   dass sie passt, und zu langer Text wird mit „…“ abgeschnitten.
+- Es braucht ein Tessera mit Plugin-API 0.26 oder neuer (für den Hintergrund).
 - Die Kachel hat eine Zeile. Für mehrere Zeilen, Überschriften und Farben in einer Kachel passt Tesseras eigene Kachel
   **Vorlage** (Template) besser.

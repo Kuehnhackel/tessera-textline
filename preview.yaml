@@ -24,5 +24,12 @@ tiles:
       underline: true
       color: accent
   - tile: line
+    name: On a coloured card
+    sizes: [2x1]
+    options:
+      text: "Kitchen"
+      underline: true
+      background: yellow
+  - tile: line
     name: Empty
     sizes: [2x1]
