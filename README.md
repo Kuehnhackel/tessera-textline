@@ -6,7 +6,8 @@ further in percent, **bold**, underlined, left, centred or right, in the screen'
 ## Setting up
 
 1. Add the plugin to a screen in Tessera. The screen is built again once.
-2. Under Layout, add the tile **Text line** from the Plugins group of the library.
+2. Under Layout, add the tile **Text line** from the Plugins group of the library. It can be anything from 1×1 to the
+   screen's whole grid (5×5 on the 10-inch screens), or fill a page alone.
 3. In the inspector, type the **Text** (up to 64 characters) and choose how it looks:
 
 | Option | What it does |
