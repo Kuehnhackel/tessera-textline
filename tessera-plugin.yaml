@@ -1,7 +1,7 @@
 # The manifest: who made the plugin, what it may do, and what the Tessera app shows. It holds no code and no words:
 # every name, label and hint below is a key into translations/<language>.json, part "app" (docs/MANIFEST.md).
 id: textline
-version: 0.1.1
+version: 0.1.2
 # 0.15 for the option of kind entity (a state shown in the line as {state}).
 api: "0.15"
 icon: form-textbox
@@ -20,8 +20,8 @@ tiles:
   - id: line
     name: tile_name
     icon: form-textbox
-    # Up to the whole grid (the 10-inch screens have five by five), and the whole page.
-    sizes: { min: 1x1, max: 9x9, full: true }
+    # Up to the whole grid (five by five on the 10-inch screens): a tile that reaches it can take the whole page.
+    sizes: { min: 1x1, max: 9x9 }
     # Two labels (the second makes it bold) and a text of 64 bytes, the state beside it.
     memory: 1500
     example: tile_example

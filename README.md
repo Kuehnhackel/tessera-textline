@@ -3,7 +3,7 @@
 One line of text on a tile, as large as you like: one of the screen's text sizes or the largest that fits, scaled
 further in percent, **bold**, underlined, left, centred or right, in the screen's normal, grey or accent colour.
 
-## Setting up
+## Set up
 
 1. Add the plugin to a screen in Tessera. The screen is built again once.
 2. Under Layout, add the tile **Text line** from the Plugins group of the library. It can be anything from 1×1 to the
